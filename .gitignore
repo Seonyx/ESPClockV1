@@ -3,3 +3,4 @@ build/
 *.bin
 *.elf
 credentials.h
+CLAUDE.md
